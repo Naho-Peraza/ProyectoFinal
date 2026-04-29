@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Tue Apr 28 05:20:48 UTC 2026:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.14.2.0 - (???): instance a816c00e-019d-d288-677d-000008b1af10 
+on database directory /home/claude/FidnessGym/fidness_db with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@639fee48 
+Loaded from file:/home/claude/FidnessGym/lib/derby.jar
+java.vendor=Ubuntu
+java.runtime.version=21.0.10+7-Ubuntu-124.04
+user.dir=/home/claude/FidnessGym
+os.name=Linux
+os.arch=amd64
+os.version=4.4.0
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
